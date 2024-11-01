@@ -1,0 +1,1 @@
+É para fazer a ligação do banco de dados com a parte de front end.
